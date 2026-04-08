@@ -1,0 +1,30 @@
+2026-04-07 10:56:57 -> [Medium] ZONE_ENTRY [Cam 1] Unknown entry on camera 1
+2026-04-07 10:56:57 -> [High] INTRUSION [Cam 1] Unknown person in restricted zone
+2026-04-07 10:56:58 -> [Medium] ZONE_ENTRY [Cam 1] Unknown entry on camera 1
+2026-04-07 10:56:58 -> [Medium] ZONE_ENTRY [Cam 1] Unknown entry on camera 1
+2026-04-07 10:57:07 -> [High] INTRUSION [Cam 1] Unknown person in restricted zone
+2026-04-07 10:57:17 -> [High] INTRUSION [Cam 1] Unknown person in restricted zone
+2026-04-07 10:57:27 -> [High] INTRUSION [Cam 1] Unknown person in restricted zone
+2026-04-07 10:57:38 -> [High] INTRUSION [Cam 1] Unknown person in restricted zone
+2026-04-07 10:58:09 -> [Medium] ZONE_ENTRY [Cam 1] Unknown entry on camera 1
+2026-04-07 10:58:09 -> [High] INTRUSION [Cam 1] Unknown person in restricted zone
+2026-04-07 10:58:17 -> [High] RULE_SECURITY [Cam 1] Rule 'Motion + no_face' matched expression: motion_detected and no_face_detected
+2026-04-07 10:58:19 -> [Medium] ZONE_ENTRY [Cam 2] Unknown entry on camera 2
+2026-04-07 10:58:19 -> [High] INTRUSION [Cam 2] Unknown person in restricted zone
+2026-04-07 10:58:20 -> [Medium] ZONE_ENTRY [Cam 1] Unknown entry on camera 1
+2026-04-07 10:58:20 -> [High] INTRUSION [Cam 1] Unknown person in restricted zone
+2026-04-07 10:58:29 -> [Medium] ZONE_ENTRY [Cam 2] Unknown entry on camera 2
+2026-04-07 10:58:33 -> [High] INTRUSION [Cam 2] Unknown person in restricted zone
+2026-04-07 11:08:52 -> [High] RULE_SECURITY [Cam 1] Rule 'Motion + no_face' matched expression: motion_detected and no_face_detected
+2026-04-07 11:08:55 -> [Medium] ZONE_ENTRY [Cam 1] Unknown entry on camera 1
+2026-04-07 11:08:55 -> [High] INTRUSION [Cam 1] Unknown person in restricted zone
+2026-04-07 11:23:49 -> [High] RULE_SECURITY [Cam 1] Rule 'Motion + no_face' matched expression: motion_detected and no_face_detected
+2026-04-07 11:23:58 -> [Medium] ZONE_ENTRY [Cam 1] Unknown entry on camera 1
+2026-04-07 11:23:58 -> [High] INTRUSION [Cam 1] Unknown person in restricted zone
+2026-04-07 11:45:59 -> [High] RULE_SECURITY [Cam 1] Rule 'Motion + no_face' matched expression: motion_detected and no_face_detected
+2026-04-07 14:13:42 -> [Medium] ZONE_ENTRY [Cam 1] Unknown entry on camera 1
+2026-04-07 14:13:42 -> [High] INTRUSION [Cam 1] Unknown person in restricted zone
+2026-04-07 14:13:43 -> [Medium] ZONE_ENTRY [Cam 1] Unknown entry on camera 1
+2026-04-07 14:13:44 -> [High] RULE_SECURITY [Cam 1] Rule 'Motion + no_face' matched expression: motion_detected and no_face_detected
+2026-04-07 14:13:55 -> [High] INTRUSION [Cam 1] Unknown person in restricted zone
+2026-04-07 14:17:53 -> [Medium] RULE_ENERGY Rule 'Energy spike' matched expression: energy_spike

@@ -1,0 +1,1 @@
+-r AI_Smart_System/requirements.txt

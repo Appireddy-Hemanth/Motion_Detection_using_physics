@@ -1,0 +1,25 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime artifacts
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Model and package binaries (keep local, do not commit)
+*.pt
+*.pth
+*.whl
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
